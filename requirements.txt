@@ -1,0 +1,14 @@
+streamlit>=1.20
+pandas
+pyarrow
+chromadb
+sentence-transformers
+transformers
+requests
+python-dotenv
+rapidfuzz
+tqdm
+scikit-learn
+nltk
+streamlit
+google-generativeai

@@ -1,0 +1,21 @@
+CompanyID,CompanyName,Industry,FoundedYear,EmployeeCount,RevenueUSD_Millions,City,Country
+1,"Acme Corp 5421",Technology,2015,24591,37812.45,Tokyo,USA
+2,"Globex Inc Ltd",Finance,1987,1283,9123.67,London,Canada
+3,"Soylent Co 1992",Healthcare,2005,45678,45678.12,Sydney,Germany
+4,"Initech Ltd SARL",Retail,1965,567,1234.89,New York,Singapore
+5,"Umbrella Corporation GmbH",Manufacturing,2018,3456,34567.89,Berlin,UAE
+6,"Cyberdyne Systems 8765",Energy,1999,8901,8901.23,Dubai,India
+7,"Wayne Enterprises Inc",Telecom,1972,23456,23456.78,Mumbai,USA
+8,"Stark Industries Ltd",Food & Beverage,2008,12345,12345.67,San Francisco,UK
+9,"Oscorp 4432",Automotive,1955,7890,7890.12,Tokyo,Japan
+10,"Buy n Large PLC",Entertainment,2020,345,34567.89,London,Australia
+11,"Acme Corp Ltd",Technology,1982,45678,45678.45,New York,Germany
+12,"Globex Inc 3210",Finance,2012,1234,1234.56,Singapore,Canada
+13,"Soylent Co Inc",Healthcare,1995,56789,56789.01,Berlin,Singapore
+14,"Initech Ltd 9876",Retail,2003,890,890.12,Dubai,UAE
+15,"Umbrella Corporation SARL",Manufacturing,1968,2345,2345.67,Mumbai,India
+16,"Cyberdyne Systems Ltd",Energy,2019,6789,6789.34,San Francisco,USA
+17,"Wayne Enterprises 5544",Telecom,1975,12345,12345.78,Tokyo,UK
+18,"Stark Industries GmbH",Food & Beverage,2001,4567,4567.89,London,Japan
+19,"Oscorp Inc",Automotive,1989,89012,89012.34,Sydney,Australia
+20,"Buy n Large 1123",Entertainment,2014,3456,3456.78,Berlin,Germany

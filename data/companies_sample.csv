@@ -1,0 +1,11 @@
+company_name,industry,description,employee_count,country,website
+ZS,Consulting,"ZS is a professional services firm that works with companies to develop and deliver products and services.",12000,USA,https://www.zs.com
+Indus Insights,Consulting,"Indus Insights is an analytics company focused on product analytics and business insights.",800,India,https://www.indusinsights.com
+IQVIA,Healthcare,"IQVIA provides advanced analytics, technology solutions and contract research services to the life sciences industry.",70000,USA,https://www.iqvia.com
+BlackRock,Finance,"BlackRock is a global asset manager and provider of investment technology and advisory services.",19000,USA,https://www.blackrock.com
+Mastercard,Finance,"Mastercard is a global payments & technology company that connects consumers, financial institutions, merchants, governments and businesses.",24000,USA,https://www.mastercard.com
+HiLabs,Technology,"HiLabs builds data pipelines and ML tools for analytics-driven companies.",200,India,https://www.hilabs.example
+InfoEdge,Internet,"Info Edge (India) Ltd. operates internet businesses in recruitment, real estate, and education.",2000,India,https://www.infoedge.in
+ZS Labs,Technology,"ZS Labs is the R&D arm for analytics at ZS focusing on productized data solutions.",150,USA,https://www.zslabs.example
+SmallAnalytics,Consulting,"SmallAnalytics is a boutique analytics firm specializing in marketing analytics for SMEs.",45,UK,https://www.smalla.example
+DataMasters,Technology,"DataMasters provides end-to-end analytics and AI services for enterprises.",500,Canada,https://www.datamasters.example

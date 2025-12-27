@@ -1,0 +1,240 @@
+[
+  {
+    "query": "Compare blackrock with Mastercard",
+    "answer": "Based on the retrieved company records, here's a comparison between BlackRock and Mastercard:\n\n**Similarities:**\n\n- Both are global companies in the finance industry [BlackRock, Mastercard]\n- Headquartered in the USA [BlackRock, Mastercard]\n- Have a significant number of employees (around 19,000 for BlackRock and 24,000 for Mastercard) [BlackRock, Mastercard]\n\n**Differences:**\n\n- Industry focus: BlackRock is a global asset manager, while Mastercard is a global payments and technology company [BlackRock, Mastercard]\n- Website: BlackRock's website is https://www.blackrock.com, while Mastercard's website is https://www.mastercard.com [BlackRock, Mastercard]\n\nSources:\n- BlackRock\n- Mastercard",
+    "sources": [
+      {
+        "doc": "Mastercard \n Industry: Finance \n Mastercard is a global payments & technology company that connects consumers, financial institutions, merchants, governments and businesses. \n Employees: 24000 \n HQ: USA \n Website: https://www.mastercard.com",
+        "meta": {
+          "website": "https://www.mastercard.com",
+          "industry": "Finance",
+          "employee_count": "24000",
+          "country": "USA",
+          "company_name": "Mastercard"
+        },
+        "score": 0.9707980155944824
+      },
+      {
+        "doc": "BlackRock \n Industry: Finance \n BlackRock is a global asset manager and provider of investment technology and advisory services. \n Employees: 19000 \n HQ: USA \n Website: https://www.blackrock.com",
+        "meta": {
+          "industry": "Finance",
+          "website": "https://www.blackrock.com",
+          "employee_count": "19000",
+          "company_name": "BlackRock",
+          "country": "USA"
+        },
+        "score": 1.0492042303085327
+      },
+      {
+        "doc": "Buy n Large 1123",
+        "meta": {
+          "FoundedYear": 2014,
+          "RevenueUSD_Millions": 3456.78,
+          "EmployeeCount": 3456,
+          "CompanyID": 20,
+          "City": "Berlin",
+          "Country": "Germany",
+          "Industry": "Entertainment"
+        },
+        "score": 1.7073694467544556
+      },
+      {
+        "doc": "Cyberdyne Systems Ltd",
+        "meta": {
+          "FoundedYear": 2019,
+          "RevenueUSD_Millions": 6789.34,
+          "City": "San Francisco",
+          "Industry": "Energy",
+          "Country": "USA",
+          "CompanyID": 16,
+          "EmployeeCount": 6789
+        },
+        "score": 1.7354013919830322
+      },
+      {
+        "doc": "Oscorp Inc",
+        "meta": {
+          "Industry": "Automotive",
+          "RevenueUSD_Millions": 89012.34,
+          "Country": "Australia",
+          "City": "Sydney",
+          "FoundedYear": 1989,
+          "EmployeeCount": 89012,
+          "CompanyID": 19
+        },
+        "score": 1.7515645027160645
+      },
+      {
+        "doc": "Umbrella Corporation GmbH",
+        "meta": {
+          "EmployeeCount": 3456,
+          "RevenueUSD_Millions": 34567.89,
+          "CompanyID": 5,
+          "Industry": "Manufacturing",
+          "Country": "UAE",
+          "FoundedYear": 2018,
+          "City": "Berlin"
+        },
+        "score": 1.7972930669784546
+      }
+    ]
+  },
+  {
+    "query": "Compare blackrock with Mastercard, give imp info",
+    "answer": "Here's a concise comparison between BlackRock and Mastercard:\n\n**Similarities:**\n- Global finance companies [BlackRock, Mastercard]\n- Headquartered in the USA [BlackRock, Mastercard]\n- Significant employee base [BlackRock, Mastercard]\n\n**Differences:**\n- Industry focus: Asset management (BlackRock) vs Payments and technology (Mastercard) [BlackRock, Mastercard]\n- Website: https://www.blackrock.com (BlackRock) vs https://www.mastercard.com (Mastercard) [BlackRock, Mastercard]\n\n**Important Information:**\n- Both companies have a significant global presence.\n- BlackRock focuses on asset management, while Mastercard is a leader in payments and technology.\n\nSources:\n- BlackRock\n- Mastercard",
+    "sources": [
+      {
+        "doc": "Mastercard \n Industry: Finance \n Mastercard is a global payments & technology company that connects consumers, financial institutions, merchants, governments and businesses. \n Employees: 24000 \n HQ: USA \n Website: https://www.mastercard.com",
+        "meta": {
+          "website": "https://www.mastercard.com",
+          "country": "USA",
+          "employee_count": "24000",
+          "industry": "Finance",
+          "company_name": "Mastercard"
+        },
+        "score": 1.0215048789978027
+      },
+      {
+        "doc": "BlackRock \n Industry: Finance \n BlackRock is a global asset manager and provider of investment technology and advisory services. \n Employees: 19000 \n HQ: USA \n Website: https://www.blackrock.com",
+        "meta": {
+          "company_name": "BlackRock",
+          "website": "https://www.blackrock.com",
+          "employee_count": "19000",
+          "industry": "Finance",
+          "country": "USA"
+        },
+        "score": 1.1038814783096313
+      },
+      {
+        "doc": "Cyberdyne Systems Ltd",
+        "meta": {
+          "FoundedYear": 2019,
+          "Country": "USA",
+          "RevenueUSD_Millions": 6789.34,
+          "EmployeeCount": 6789,
+          "City": "San Francisco",
+          "CompanyID": 16,
+          "Industry": "Energy"
+        },
+        "score": 1.6888480186462402
+      },
+      {
+        "doc": "Buy n Large 1123",
+        "meta": {
+          "Industry": "Entertainment",
+          "EmployeeCount": 3456,
+          "CompanyID": 20,
+          "City": "Berlin",
+          "Country": "Germany",
+          "FoundedYear": 2014,
+          "RevenueUSD_Millions": 3456.78
+        },
+        "score": 1.7024779319763184
+      },
+      {
+        "doc": "Wayne Enterprises Inc",
+        "meta": {
+          "EmployeeCount": 23456,
+          "City": "Mumbai",
+          "RevenueUSD_Millions": 23456.78,
+          "Country": "USA",
+          "FoundedYear": 1972,
+          "CompanyID": 7,
+          "Industry": "Telecom"
+        },
+        "score": 1.707330584526062
+      },
+      {
+        "doc": "Oscorp Inc",
+        "meta": {
+          "City": "Sydney",
+          "CompanyID": 19,
+          "RevenueUSD_Millions": 89012.34,
+          "Industry": "Automotive",
+          "EmployeeCount": 89012,
+          "FoundedYear": 1989,
+          "Country": "Australia"
+        },
+        "score": 1.7215908765792847
+      }
+    ]
+  },
+  {
+    "query": "Compare blackrock with Mastercard, give imp info, give detailed info",
+    "answer": "Here's a comprehensive comparison between BlackRock and Mastercard:\n\n**Similarities:**\n\n- Global finance companies [BlackRock, Mastercard]\n- Headquartered in the USA [BlackRock, Mastercard]\n- Significant employee base (around 19,000 for BlackRock and 24,000 for Mastercard) [BlackRock, Mastercard]\n\n**Differences:**\n\n- Industry focus: Asset management (BlackRock) vs Payments and technology (Mastercard) [BlackRock, Mastercard]\n- Website: https://www.blackrock.com (BlackRock) vs https://www.mastercard.com (Mastercard) [BlackRock, Mastercard]\n\n**Important Information:**\n\n- Both companies have a significant global presence.\n- BlackRock focuses on asset management, while Mastercard is a leader in payments and technology.\n\n**Detailed Information:**\n\n- BlackRock is a global asset manager and provider of investment technology and advisory services.\n- Mastercard is a global payments and technology company that connects consumers, financial institutions, merchants, governments, and businesses.\n- BlackRock has around 19,000 employees, while Mastercard has around 24,000 employees.\n- Both companies have a strong online presence with their respective websites.\n\nSources:\n- BlackRock\n- Mastercard",
+    "sources": [
+      {
+        "doc": "Mastercard \n Industry: Finance \n Mastercard is a global payments & technology company that connects consumers, financial institutions, merchants, governments and businesses. \n Employees: 24000 \n HQ: USA \n Website: https://www.mastercard.com",
+        "meta": {
+          "employee_count": "24000",
+          "company_name": "Mastercard",
+          "website": "https://www.mastercard.com",
+          "industry": "Finance",
+          "country": "USA"
+        },
+        "score": 1.0155044794082642
+      },
+      {
+        "doc": "BlackRock \n Industry: Finance \n BlackRock is a global asset manager and provider of investment technology and advisory services. \n Employees: 19000 \n HQ: USA \n Website: https://www.blackrock.com",
+        "meta": {
+          "company_name": "BlackRock",
+          "website": "https://www.blackrock.com",
+          "industry": "Finance",
+          "country": "USA",
+          "employee_count": "19000"
+        },
+        "score": 1.0773520469665527
+      },
+      {
+        "doc": "Cyberdyne Systems Ltd",
+        "meta": {
+          "EmployeeCount": 6789,
+          "RevenueUSD_Millions": 6789.34,
+          "CompanyID": 16,
+          "City": "San Francisco",
+          "Industry": "Energy",
+          "FoundedYear": 2019,
+          "Country": "USA"
+        },
+        "score": 1.6477140188217163
+      },
+      {
+        "doc": "Buy n Large 1123",
+        "meta": {
+          "CompanyID": 20,
+          "RevenueUSD_Millions": 3456.78,
+          "FoundedYear": 2014,
+          "Country": "Germany",
+          "Industry": "Entertainment",
+          "EmployeeCount": 3456,
+          "City": "Berlin"
+        },
+        "score": 1.6913414001464844
+      },
+      {
+        "doc": "Wayne Enterprises Inc",
+        "meta": {
+          "RevenueUSD_Millions": 23456.78,
+          "FoundedYear": 1972,
+          "Country": "USA",
+          "City": "Mumbai",
+          "Industry": "Telecom",
+          "CompanyID": 7,
+          "EmployeeCount": 23456
+        },
+        "score": 1.7098281383514404
+      },
+      {
+        "doc": "InfoEdge \n Industry: Internet \n Info Edge (India) Ltd. operates internet businesses in recruitment, real estate, and education. \n Employees: 2000 \n HQ: India \n Website: https://www.infoedge.in",
+        "meta": {
+          "employee_count": "2000",
+          "industry": "Internet",
+          "company_name": "InfoEdge",
+          "country": "India",
+          "website": "https://www.infoedge.in"
+        },
+        "score": 1.7118678092956543
+      }
+    ]
+  }
+]
